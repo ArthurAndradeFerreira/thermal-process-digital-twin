@@ -71,7 +71,7 @@ print("\nPreparando base de dados para o Power BI...")
 
 # Criando colunas analíticas extras
 df['Erro_Absoluto'] = np.abs(df['Setpoint'] - df['Temperatura_C'])
-df['Status_Estabilidade'] = np.where(df['Erro_Absoluto'] <= 2.0, 'Estável', 'Instável') # Considera estável se o erro for menor que 2°C
+df['Status_Estabilidade'] = np.where(df['Erro_Absoluto'] <= 1.5, 'Estável', 'Instável') # Considera estável se o erro for menor que 2°C
 
 # Exportando o dataset limpo
 df.to_csv('dataset_powerbi.csv', index=False)

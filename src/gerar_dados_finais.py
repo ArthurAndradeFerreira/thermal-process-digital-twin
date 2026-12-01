@@ -4,7 +4,7 @@ import numpy as np
 # Parâmetros da simulação
 tempo_total = 300 # 5 minutos de processo
 dt = 1.0 # 1 segundo por ciclo
-setpoint = 50.0
+setpoint = 60.0
 
 # Arrays para guardar os dados
 tempos = np.arange(0, tempo_total, dt)
